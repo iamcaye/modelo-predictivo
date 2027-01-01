@@ -45,14 +45,14 @@ La primera ejecución descarga `flights.csv` (unos 107 MB) y comprueba su integr
 2. **Preparación:** selección de la ruta R1 con parámetros nominales y agregación en intervalos de un segundo (33 996 intervalos de 181 vuelos).
 3. **Partición por vuelo:** 115 vuelos de entrenamiento, 29 de validación y 37 de prueba, sin vuelos compartidos entre conjuntos.
 4. **Modelado:** comparación de los cuatro modelos y selección por RMSE en validación.
-5. **Interpretación:** importancia por permutación y agrupación exploratoria de vuelos con K-Means.
+5. **Interpretación:** importancia por permutación y agrupación exploratoria de vuelos con K-Means (k=8, elegido entre 2 y 10 por silhouette y contrastado con inercia, Calinski-Harabasz y Davies-Bouldin).
 
 ## Limitaciones
 
 - Los datos corresponden a un único modelo de dron y una sola ruta, por lo que los resultados no son generalizables a otras plataformas.
 - Vuelos de un mismo día pueden aparecer en distintas particiones.
 - La agregación por segundo suaviza los picos de potencia.
-- Los grupos de K-Means están poco separados (silhouette de 0,237) y son solo exploratorios.
+- Los grupos de K-Means están poco separados (silhouette de 0,254) y son solo exploratorios.
 
 ## Datos
 
