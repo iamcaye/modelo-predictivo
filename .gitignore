@@ -14,3 +14,11 @@ wheels/
 
 # Datos (el notebook los descarga automáticamente)
 flights.csv
+
+# Figuras generadas por el notebook
+clusters.png
+corr.png
+eda.png
+flight.png
+importance.png
+results.png

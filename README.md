@@ -12,7 +12,7 @@ Métricas sobre 37 vuelos de prueba, no utilizados durante el entrenamiento:
 |---|---:|---:|---:|
 | Media (referencia) | 185,25 | 233,49 | -0,010 |
 | Regresión lineal | 139,07 | 166,53 | 0,486 |
-| Random Forest | 21,14 | 35,82 | 0,976 |
+| Random Forest | 21,11 | 35,78 | 0,976 |
 | **MLP (elegido)** | **22,04** | **34,08** | **0,978** |
 
 La MLP se eligió por su RMSE en validación, antes de evaluar la prueba, y reduce el RMSE un 85,4 % respecto a la referencia. Las variables más influyentes fueron la velocidad vertical, la velocidad angular y la altura relativa.
