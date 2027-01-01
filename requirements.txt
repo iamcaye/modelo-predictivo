@@ -1,0 +1,10 @@
+# Análisis y modelado
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+
+# Ejecución del notebook
+jupyterlab
+ipykernel
