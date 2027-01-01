@@ -1,7 +1,7 @@
 [project]
 name = "modelo-predictivo"
 version = "0.1.0"
-description = "Add your description here"
+description = "Predicción del consumo eléctrico de un UAV con aprendizaje automático"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
